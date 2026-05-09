@@ -142,7 +142,12 @@ python main.py
 
 ## ATS Python Code
 
-![ATS Code](images/ats_code.png)
+![ATS Code](images/ats_code_1.png)
+![ATS Code](images/ats_code_2.png)
+![ATS Code](images/ats_code_3.png)
+![ATS Code](images/ats_code_4.png)
+![ATS Code](images/ats_code_5.png)
+
 
 ---
 
